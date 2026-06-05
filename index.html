@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zahiré Travel | Experiencias inolvidables</title>
+    <style>
+        /* Aquí van todos los diseños */
+        * { box-sizing: border-box; }
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; margin: 0; color: #333; line-height: 1.6; }
+        
+        header { background: #0a1f33; color: #d4af37; padding: 1.5rem; text-align: center; }
+        
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                        url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); 
+            background-size: cover; 
+            background-position: center;
+            height: 60vh; 
+            display: flex; 
+            flex-direction: column; 
+            justify-content: center; 
+            align-items: center; 
+            color: white; 
+            text-align: center; 
+            padding: 20px;
+        }
+
+        .container { padding: 40px 20px; max-width: 900px; margin: auto; text-align: center; }
+        
+        .btn { 
+            background: #d4af37; 
+            color: #0a1f33; 
+            padding: 15px 30px; 
+            text-decoration: none; 
+            font-weight: bold; 
+            border-radius: 5px; 
+            display: inline-block;
+            margin-top: 20px;
+            transition: 0.3s;
+        }
+        
+        .btn:hover { background: #b8962f; }
+
+        .features { display: flex; gap: 20px; justify-content: center; margin-top: 30px; flex-wrap: wrap; }
+        
+        .card { 
+            border: 1px solid #d4af37; 
+            padding: 20px; 
+            border-radius: 10px; 
+            width: 300px; 
+            background: #f9f9f9;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ZAHIRÉ TRAVEL</h1>
+    </header>
+
+    <div class="hero">
+        <h1>Descubre el Mundo con Elegancia</h1>
+        <p>Creamos viajes únicos para familias y exploradores.</p>
+        <a href="https://wa.me/+525642759133" class="btn">Contáctanos por WhatsApp</a>
+    </div>
+
+    <div class="container">
+        <h2>Nuestros Servicios</h2>
+        <div class="features">
+            <div class="card">
+                <h3>Viajes Familiares</h3>
+                <p>Destinos diseñados para la comodidad y diversión de todos.</p>
+            </div>
+            <div class="card">
+                <h3>Tours Exclusivos</h3>
+                <p>Explora rincones escondidos con atención personalizada.</p>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
